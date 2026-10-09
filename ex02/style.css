@@ -1,0 +1,24 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+#card {
+    background-color: lightgray;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+.active {
+    background-color: lightgreen;
+    border: 2px solid green;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
