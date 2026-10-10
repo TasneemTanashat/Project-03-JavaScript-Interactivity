@@ -42,3 +42,10 @@ console.log(checkAccess(20, true));
 console.log(checkAccess(17, true));
 console.log(checkAccess(20, false));
 console.log(checkAccess(20, "yes"));
+
+console.log("Equality tests:");
+console.log(5 == "5");
+console.log(5 === "5");
+
+console.log(true == 1);
+console.log(true === 1);
